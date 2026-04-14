@@ -1,0 +1,55 @@
+# ============================================
+# SUP GALAPAGOS - .gitignore
+# Estrategia: whitelist (solo trackear codigo custom)
+# ============================================
+
+# Ignorar todo por defecto
+/*
+
+# Excepciones en la raiz
+!.gitignore
+!SUPERPOWERS.md
+
+# Permitir carpeta central (solo codigo custom dentro)
+!central/
+
+# ---- Dentro de central/ ----
+# Ignorar todo en central
+central/*
+
+# Permitir solo wp-content
+!central/wp-content/
+
+# Dentro de wp-content, ignorar todo
+central/wp-content/*
+
+# Permitir solo plugins y themes custom
+!central/wp-content/plugins/
+!central/wp-content/themes/
+
+# Plugins: ignorar todos, excepto los custom
+central/wp-content/plugins/*
+!central/wp-content/plugins/central-booking/
+!central/wp-content/plugins/migrator-plugin-0.1.0/
+
+# central-booking: ignorar vendor/
+central/wp-content/plugins/central-booking/vendor/
+
+# Themes: ignorar todos, excepto blocksy-child
+central/wp-content/themes/*
+!central/wp-content/themes/blocksy-child/
+
+# ---- Ignorar www/ completamente ----
+# (instalacion de desarrollo/espejo, no va en git)
+www/
+
+# ---- Archivos sensibles y temporales ----
+wp-config.php
+wp-config_old.php
+*.log
+*.zip
+*.phar
+.env
+.env.local
+.DS_Store
+Thumbs.db
