@@ -17,6 +17,10 @@
 # Ignorar todo en central
 central/*
 
+# Permitir wp-config.php y .env.example (pero NO .env con credenciales reales)
+!central/wp-config.php
+!central/.env.example
+
 # Permitir solo wp-content
 !central/wp-content/
 
@@ -44,8 +48,9 @@ central/wp-content/themes/*
 www/
 
 # ---- Archivos sensibles y temporales ----
-wp-config.php
-wp-config_old.php
+# wp-config.php en raiz (central/wp-config.php se permite arriba con !central/wp-config.php)
+/wp-config.php
+/wp-config_old.php
 *.log
 *.zip
 *.phar
