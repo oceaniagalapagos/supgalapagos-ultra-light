@@ -9,6 +9,11 @@
 # Excepciones en la raiz
 !.gitignore
 !SUPERPOWERS.md
+!CLAUDE.md
+!docs/
+
+# Ignorar cache de Firecrawl
+.firecrawl/
 
 # Permitir carpeta central (solo codigo custom dentro)
 !central/
@@ -42,6 +47,13 @@ central/wp-content/plugins/central-booking/vendor/
 # Themes: ignorar todos, excepto blocksy-child
 central/wp-content/themes/*
 !central/wp-content/themes/blocksy-child/
+
+# Permitir tema custom galapagos-ultra-light en raiz
+!wp-content/
+wp-content/*
+!wp-content/themes/
+wp-content/themes/*
+!wp-content/themes/galapagos-ultra-light/
 
 # ---- Ignorar www/ completamente ----
 # (instalacion de desarrollo/espejo, no va en git)
