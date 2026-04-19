@@ -8,8 +8,8 @@
  * Viewport Width: 400
  */
 ?>
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}}},"backgroundColor":"light-gray","layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-light-gray-background-color has-background">
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|40","right":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40"}},"color":{"background":"var(--sg-stone-50)"},"border":{"radius":"2px"},"boxShadow":"0 4px 18px rgba(0,0,0,0.10)"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="background-color: var(--sg-stone-50); border-radius: 2px; box-shadow: 0 4px 18px rgba(0,0,0,0.10);">
     <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
     <figure class="wp-block-image size-large">
         <img src="" alt="<?php echo esc_attr__( 'Tour image', 'galapagos-ultra-light' ); ?>" />

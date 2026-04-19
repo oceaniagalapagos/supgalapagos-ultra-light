@@ -8,8 +8,8 @@
  * Viewport Width: 1200
  */
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"backgroundColor":"light-gray","layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-light-gray-background-color has-background" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}},"color":{"background":"var(--sg-stone-50)"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="background-color: var(--sg-stone-50); padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
     <!-- wp:heading {"textAlign":"center","fontSize":"x-large"} -->
     <h2 class="wp-block-heading has-text-align-center has-x-large-font-size">
         <?php echo esc_html__( '¿Por qué elegir nuestros tours?', 'galapagos-ultra-light' ); ?>

@@ -8,8 +8,8 @@
  * Viewport Width: 1200
  */
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"backgroundColor":"primary","textColor":"base","layout":{"type":"constrained"}} -->
-<div class="wp-block-group has-primary-background-color has-base-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
+<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}},"color":{"background":"var(--sg-orange)","text":"var(--sg-white)"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="background-color: var(--sg-orange); color: var(--sg-white); padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
     <!-- wp:heading {"textAlign":"center","textColor":"base","fontSize":"x-large"} -->
     <h2 class="wp-block-heading has-text-align-center has-base-color has-text-color has-x-large-font-size">
         <?php echo esc_html__( '¿Listo para tu aventura?', 'galapagos-ultra-light' ); ?>
