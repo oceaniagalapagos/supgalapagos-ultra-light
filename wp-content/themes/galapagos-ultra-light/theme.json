@@ -10,34 +10,49 @@
             "defaultPalette": false,
             "palette": [
                 {
-                    "color": "#0B5563",
-                    "name": "Primary",
-                    "slug": "primary"
+                    "color": "#e36a1e",
+                    "name": "Orange",
+                    "slug": "orange"
                 },
                 {
-                    "color": "#E8A638",
-                    "name": "Accent",
-                    "slug": "accent"
+                    "color": "#f0882a",
+                    "name": "Orange Light",
+                    "slug": "orange-light"
                 },
                 {
-                    "color": "#FFFFFF",
-                    "name": "Base",
-                    "slug": "base"
+                    "color": "#1e73be",
+                    "name": "Blue",
+                    "slug": "blue"
                 },
                 {
-                    "color": "#1A1A1A",
-                    "name": "Contrast",
-                    "slug": "contrast"
+                    "color": "#f39c12",
+                    "name": "Gold",
+                    "slug": "gold"
                 },
                 {
-                    "color": "#F5F5F5",
-                    "name": "Light Gray",
-                    "slug": "light-gray"
-                },
-                {
-                    "color": "#7CB342",
+                    "color": "#3ea86b",
                     "name": "Green",
                     "slug": "green"
+                },
+                {
+                    "color": "#d84a38",
+                    "name": "Red",
+                    "slug": "red"
+                },
+                {
+                    "color": "#2a2a2a",
+                    "name": "Ink",
+                    "slug": "ink"
+                },
+                {
+                    "color": "#f7f7f5",
+                    "name": "Stone",
+                    "slug": "stone"
+                },
+                {
+                    "color": "#ffffff",
+                    "name": "White",
+                    "slug": "white"
                 }
             ]
         },

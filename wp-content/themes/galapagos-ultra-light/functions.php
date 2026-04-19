@@ -55,6 +55,14 @@ function gul_enqueue_assets() {
 		array(),
 		GUL_VERSION
 	);
+
+	// Enqueue design system CSS
+	wp_enqueue_style(
+		'galapagos-ultra-light-design-system',
+		get_template_directory_uri() . '/assets/css/design-system.css',
+		array(),
+		GUL_VERSION
+	);
 }
 add_action( 'wp_enqueue_scripts', 'gul_enqueue_assets' );
 
